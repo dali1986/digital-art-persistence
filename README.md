@@ -52,9 +52,9 @@ Packaging and checking a work also needs `playwright`, `pillow`, `numpy` and a C
 
 ## Contributing
 
-This is meant to be built on. See [CONTRIBUTING.md](CONTRIBUTING.md) for how to propose a change, and the Open questions section of [Part 6](spec/6-practice-proof-roadmap.md) for where help is most needed: a second, independent verifier, legal review, and profiles for AI-dependent and spatial work.
+This is meant to be built on. See [CONTRIBUTING.md](https://github.com/dali1986/digital-art-persistence/blob/main/CONTRIBUTING.md) for how to propose a change, and the Open questions section of [Part 6](spec/6-practice-proof-roadmap.md) for where help is most needed: a second, independent verifier, legal review, and profiles for AI-dependent and spatial work.
 
 ## Licence
 
-- Text and diagrams: [Creative Commons Attribution 4.0 International](LICENSE-docs.md).
-- Code: [MIT](LICENSE).
+- Text and diagrams: [Creative Commons Attribution 4.0 International](https://github.com/dali1986/digital-art-persistence/blob/main/LICENSE-docs.md).
+- Code: [MIT](https://github.com/dali1986/digital-art-persistence/blob/main/LICENSE).
