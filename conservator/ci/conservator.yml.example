@@ -1,0 +1,56 @@
+name: Conservator check
+
+# Monthly check of every sealed work, plus a manual trigger.
+# Untested template: adjust the two paths below to where the tool and store live.
+
+on:
+  schedule:
+    - cron: "17 6 3 * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+env:
+  TOOL_DIR: conservator
+  CONSERVATOR_STORE: ${{ github.workspace }}/conservation-store
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install playwright pillow numpy
+          python -m playwright install --with-deps chromium
+      - name: Verify ledgers
+        working-directory: ${{ env.TOOL_DIR }}
+        run: python conservator.py ledger-verify --all
+      - name: Check all works
+        id: check
+        working-directory: ${{ env.TOOL_DIR }}
+        run: python conservator.py check --all
+        continue-on-error: true
+      - name: Commit ledgers and incidents
+        run: |
+          git config user.name "conservator"
+          git config user.email "conservator@users.noreply.github.com"
+          git add "$CONSERVATOR_STORE"
+          git diff --cached --quiet || git commit -m "conservator: scheduled check (${{ steps.check.outcome }})"
+          git push
+      - name: Open an issue on failure
+        if: steps.check.outcome == 'failure'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          gh issue create --title "Conservator: a check failed on $(date -u +%F)" \
+            --body "A scheduled check failed. See the newest folders under ledger/incidents/ in the store, then follow section 5 of RUNBOOK.md."
+      - name: Fail the run if a check failed
+        if: steps.check.outcome == 'failure'
+        run: exit 1

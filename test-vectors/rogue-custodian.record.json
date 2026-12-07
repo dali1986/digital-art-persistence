@@ -1,0 +1,565 @@
+{
+  "format": "artwork-persistence-record/0.1",
+  "title": "Illuminations",
+  "genesis": {
+    "algorithm": "sha2-256",
+    "digest": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+    "packaging": "BagIt 1.0"
+  },
+  "token": "eip155:1/erc721:0x000000000000000000000000000000000000dEaD/1",
+  "entries": [
+    {
+      "data": {
+        "blank_frames": [],
+        "bytes": 1718726,
+        "environment": {
+          "browser": "chromium 158.0.8127.88",
+          "browser_flags": [
+            "--use-angle=swiftshader",
+            "--enable-unsafe-swiftshader",
+            "--ignore-gpu-blocklist",
+            "--hide-scrollbars",
+            "--force-color-profile=srgb",
+            "--disable-lcd-text",
+            "--mute-audio"
+          ],
+          "conservator": "0.1.0",
+          "os": "Linux 6.18.44-fc-v1157 x86_64",
+          "playwright": "unknown",
+          "python": "3.13.18",
+          "recorded": "2026-12-03T20:50:12Z",
+          "webgl_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)"
+        },
+        "files": 13,
+        "outside_dependencies": [],
+        "repeatable": true,
+        "title": "Illuminations",
+        "unfinished_documents": [
+          "score/score.md",
+          "score/display.md",
+          "dormancy/algorithm.md",
+          "rights/rights.md",
+          "provenance/provenance.md"
+        ]
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "f58878e4c9236c8667132e6e65fcded178d5c08bdd4227b6bad60146e0a339a5",
+      "prev": "0000000000000000000000000000000000000000000000000000000000000000",
+      "seq": 1,
+      "tool": "conservator 0.1.0",
+      "ts": "2026-12-03T20:50:52Z",
+      "type": "sealed"
+    },
+    {
+      "data": {
+        "browser": "chromium 158.0.8127.88",
+        "console_errors": [],
+        "fixity": "pass",
+        "fixity_problems": [],
+        "metrics": {
+          "frame-00040.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00120.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00240.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          }
+        },
+        "new_outside_requests": [],
+        "page_errors": [],
+        "render": "pass",
+        "result": "pass",
+        "target": "genesis",
+        "webgl_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "227aad5b4c7c425c2fca3ba6802915d7faacc66c56e684b3c09fc71b2688862d",
+      "prev": "f58878e4c9236c8667132e6e65fcded178d5c08bdd4227b6bad60146e0a339a5",
+      "seq": 2,
+      "tool": "conservator 0.1.0",
+      "ts": "2026-12-03T20:52:56Z",
+      "type": "check"
+    },
+    {
+      "data": {
+        "fixity": "pass",
+        "fixity_problems": [],
+        "metrics": {
+          "frame-00040.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00120.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00240.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          }
+        },
+        "render": "pass",
+        "result": "pass",
+        "route": "local store"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "0723613a103473791007b109cecfd940113e5c6611fd263401f94f5e925873a6",
+      "prev": "227aad5b4c7c425c2fca3ba6802915d7faacc66c56e684b3c09fc71b2688862d",
+      "seq": 3,
+      "tool": "conservator 0.1.0",
+      "ts": "2026-12-03T20:55:53Z",
+      "type": "restore-drill"
+    },
+    {
+      "data": {
+        "browser": "chromium 158.0.8127.88",
+        "console_errors": [],
+        "fixity": "pass",
+        "fixity_problems": [],
+        "metrics": {
+          "frame-00040.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00120.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00240.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          }
+        },
+        "new_outside_requests": [],
+        "page_errors": [],
+        "render": "pass",
+        "result": "pass",
+        "target": "genesis",
+        "webgl_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "22443f6ccc189cd0a9487a499d7b920a84e9c3b0d3033844975d1685d98b1c83",
+      "prev": "0723613a103473791007b109cecfd940113e5c6611fd263401f94f5e925873a6",
+      "seq": 4,
+      "tool": "conservator 0.1.0",
+      "ts": "2026-12-03T21:02:36Z",
+      "type": "check"
+    },
+    {
+      "data": {
+        "artist": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "custodian": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "licence": {
+          "file": "licence.txt",
+          "sha256": "53d5cb540dd556ddee8a71d38ec509380a6ae0b636054db0f0fd4771d838ed6d"
+        },
+        "successor": "ed25519:43b28d55f0a16095bce9957d1cf39a6c7c7b90c6a373b1ad903e415785e517eb",
+        "trustees": "ed25519:9d77c4b9f103f3e82dd21c0846987ff46bc4c7d2ec1dd5116449342a2dea6802",
+        "verifiers": [
+          "ed25519:f2ea7e46ec9fa3ac9d6ebda1e9232a89103bc15fecc17d48a0d8f31a4dd2bc57"
+        ]
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "5af00eca634fe35fe85950f2963ccd821ed211d64482084e4822638be6bd65a8",
+      "prev": "22443f6ccc189cd0a9487a499d7b920a84e9c3b0d3033844975d1685d98b1c83",
+      "seq": 5,
+      "sig": "5ea9368650c0e619b758abd51e8c55fed342d3daa856909aab647bce75c55add596a6b5436523a53f87fdf6e46c02831b35a9d4a62d9932c7932fe97218d5200",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:53Z",
+      "type": "parties-declared"
+    },
+    {
+      "data": {
+        "asset_id": "eip155:1/erc721:0x000000000000000000000000000000000000dEaD/1",
+        "wallet_proof": null
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "4f0de024635586ef73dc0893443c2c195196935d5dff22ae0df214d114cc4d30",
+      "prev": "5af00eca634fe35fe85950f2963ccd821ed211d64482084e4822638be6bd65a8",
+      "seq": 6,
+      "sig": "1b097b4d8ca40836964cb5a9791857d8a42ceafca10aa40adb5e8e480328f174e7af716fc868d806dd35d98d8e4f4cb5d5dd88e4504821f3bb8cd8f008601f04",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:53Z",
+      "type": "token-linked"
+    },
+    {
+      "data": {
+        "by": "Artist",
+        "file": "addenda/001-score.md",
+        "kind": "score",
+        "replaces": "score/score.md",
+        "sha256": "247ab0fd5fb500762cf4a43503a79e3db09f87cc2b29e04e75761d1a127b1476"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "f6c1a79b8870c991ed681abe94c34ad9b8d03bd5a904011cb4d978c121485dc5",
+      "prev": "4f0de024635586ef73dc0893443c2c195196935d5dff22ae0df214d114cc4d30",
+      "seq": 7,
+      "sig": "4a6f25fbfb1b8e6827161817a2369e3776b0f4948f53770ddf6be02957f17b41ebb6fb0a5bfaae9918726d079259309aa20c962014f44d00c41c12c5715bdd0a",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:53Z",
+      "type": "document-added"
+    },
+    {
+      "data": {
+        "by": "Artist",
+        "file": "addenda/002-display.md",
+        "kind": "display",
+        "replaces": "score/display.md",
+        "sha256": "14020b418f99c0b3f7022532bf0568b5b04a8cff117c516c9951ac5016c0e8a5"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "d8312f763f9ee43cf75ac0d338ad66a9e0aa2163c500a547ecb9e73d08f43af7",
+      "prev": "f6c1a79b8870c991ed681abe94c34ad9b8d03bd5a904011cb4d978c121485dc5",
+      "seq": 8,
+      "sig": "50c55b5756f2881d553ef57e7aacb1eb651a496dc9b73fb47604ae903511b80e06a21a538670bc77de157946907eb694737cb6c9823a4180cc0d0b04f08c6008",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:53Z",
+      "type": "document-added"
+    },
+    {
+      "data": {
+        "by": "Artist",
+        "file": "addenda/003-algorithm.md",
+        "kind": "algorithm",
+        "replaces": "dormancy/algorithm.md",
+        "sha256": "7958ca28fa7a07544c6b14f580686ed2d69895fa6dd58c8e4d5171a35a88d9e0"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "d3f83ecfa78722102d82d864598e5dd164b0212186208a657fc33fdc8f2c8f66",
+      "prev": "d8312f763f9ee43cf75ac0d338ad66a9e0aa2163c500a547ecb9e73d08f43af7",
+      "seq": 9,
+      "sig": "68e870633673fc51845e7b9b1beeb270b4d8c0497ad1478a50ad5c751a48a7b7068ebd9ca2bc382c841c9f0fbca293ca7d516702d4a9d68bc0a43b2316bc1d0d",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:53Z",
+      "type": "document-added"
+    },
+    {
+      "data": {
+        "by": "Artist",
+        "file": "addenda/004-rights.md",
+        "kind": "rights",
+        "replaces": "rights/rights.md",
+        "sha256": "3af3082735556d900e2b861dc30c6aa3ab1af156986b762be213808e1b5c03c7"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "8be478fb85c313045fef5e5cf2d6d77f97f6d1e304f530ea626ec55c7744e60e",
+      "prev": "d3f83ecfa78722102d82d864598e5dd164b0212186208a657fc33fdc8f2c8f66",
+      "seq": 10,
+      "sig": "64e8ba883706b9a656642edb4fb793e55e246367ca15743b1488e31f62c45844e1473dae6fda6f0e8495f70ad60e423e0d57f9492bb06cd9097684c078590d00",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:54Z",
+      "type": "document-added"
+    },
+    {
+      "data": {
+        "by": "Artist",
+        "file": "addenda/005-provenance.md",
+        "kind": "provenance",
+        "replaces": "provenance/provenance.md",
+        "sha256": "4c875d8f2f50348f2f611faee0f40951d4af2c7d19e4f2b0edf9161a56b8d097"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "beabfb8d12d8a6516fd47f6bfd41808e3b8f57185e34551b4682d29ff84f9286",
+      "prev": "8be478fb85c313045fef5e5cf2d6d77f97f6d1e304f530ea626ec55c7744e60e",
+      "seq": 11,
+      "sig": "8616ab71c7faf28ee3c27f4b29985fef83d710433bacb71af994386008ef040696c14ad050efb04d34a8d6d50c3bdd3932209ac8e9831431c4221b0f2697bf0b",
+      "signer": {
+        "key": "ed25519:41153bec00d33511755e318d5426ab0318134227183d3086a94e593da1569af9",
+        "name": "Artist"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:54Z",
+      "type": "document-added"
+    },
+    {
+      "data": {
+        "location": "https://example.org/archive/illuminations",
+        "recorded_by": "Custodian-agent",
+        "route": "archive"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "6938be496a511911c538fcbe5885ab3fcdc38b53e4a589eeba4d1d7b8d72580a",
+      "prev": "beabfb8d12d8a6516fd47f6bfd41808e3b8f57185e34551b4682d29ff84f9286",
+      "seq": 12,
+      "sig": "a6a2fc41efb6d6857d00dc3fbd8fbaaad62aabe2f6909f4bc2ea7a9f9221f95e41a8b45d50032bf2f639b1ae6b16dac1a134ebd54552f8032cd15b729375c20f",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:54Z",
+      "type": "route-recorded"
+    },
+    {
+      "data": {
+        "location": "ar://EXAMPLE",
+        "recorded_by": "Custodian-agent",
+        "route": "public-network"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "f6bc3f48bbb9978225223492a08d089839dd524a334af39a6fc6d33777bd5fab",
+      "prev": "6938be496a511911c538fcbe5885ab3fcdc38b53e4a589eeba4d1d7b8d72580a",
+      "seq": 13,
+      "sig": "ebf367a52b8fe3549b7d0408289c749f310ef75a53641160bab80dfb2aacf6ea8bea5f462a3c60868470a50a38a6ed6d90b9b961522abd799e628ac492b4ac0a",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:54Z",
+      "type": "route-recorded"
+    },
+    {
+      "data": {
+        "location": "two drives, two sites",
+        "recorded_by": "Custodian-agent",
+        "route": "offline"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "48aa2f786f26de60cd478d3359a5013c9ede24858230ef73886f4d9dd18b3c4a",
+      "prev": "f6bc3f48bbb9978225223492a08d089839dd524a334af39a6fc6d33777bd5fab",
+      "seq": 14,
+      "sig": "0957b3e7f7fafa7a62d2007b860c9f3ff766d6632200d79cdc2b1f44fa379a27070f287c18e3f8a39811b8521aaf79d0aebc9e38b5a4033cddb59fc48a920b01",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:25:54Z",
+      "type": "route-recorded"
+    },
+    {
+      "data": {
+        "browser": "chromium 158.0.8127.88",
+        "console_errors": [],
+        "fixity": "pass",
+        "fixity_problems": [],
+        "metrics": {
+          "frame-00040.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00120.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00240.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          }
+        },
+        "new_outside_requests": [],
+        "page_errors": [],
+        "render": "pass",
+        "result": "pass",
+        "target": "genesis",
+        "webgl_renderer": "ANGLE (Mesa, Vulkan 1.4.335 (llvmpipe (LLVM 20.1.2 256 bits) (0x00000000)), llvmpipe)"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "048eaf35eca8369910de648b8a73c9e341556590638fb9a46eea6b2930f57e2b",
+      "prev": "48aa2f786f26de60cd478d3359a5013c9ede24858230ef73886f4d9dd18b3c4a",
+      "seq": 15,
+      "sig": "0c32c3a10cb37de52ed2f6b821ccdee237391ba159402dbf8f214293e7014ee3dcdf210a5c83065866db18426480418b53d5a669b73d396db5bb455502d1ee0e",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:27:13Z",
+      "type": "check"
+    },
+    {
+      "data": {
+        "fixity": "pass",
+        "fixity_problems": [],
+        "metrics": {
+          "frame-00040.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00120.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          },
+          "frame-00240.png": {
+            "changed_fraction": 0.0,
+            "ssim": 1.0
+          }
+        },
+        "render": "pass",
+        "result": "pass",
+        "route": "local store"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "cb8fe1930c8304fdef7b001b32de4cb5ddcf1b3f2ca33d5779556efe2c506f5a",
+      "prev": "048eaf35eca8369910de648b8a73c9e341556590638fb9a46eea6b2930f57e2b",
+      "seq": 16,
+      "sig": "89b4efc2fc40a717a3e317a58838ecfc962cfb96af5517e5558ceac73ba739ce593c69181183a386d227856fc51ccf2d83302991eab066153f578c16f4495105",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:28:29Z",
+      "type": "restore-drill"
+    },
+    {
+      "data": {
+        "grade": "P3",
+        "missing_for_next": [
+          "P4 cannot be granted by this tool: it needs trustees, a fund, independent verifiers"
+        ],
+        "valid_until": "2027-12-06T22:28:29Z"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "0c7ba05140cf53ca090205ad19402cb274e78b69bdcb1b8c02f4e1330dc30dba",
+      "prev": "cb8fe1930c8304fdef7b001b32de4cb5ddcf1b3f2ca33d5779556efe2c506f5a",
+      "seq": 17,
+      "sig": "1e07a8ea607b8d74194aa242027422dcb474c904cfb4811f0e947243282ba42999d0f6d82fcaeab3d298a75004a094bf2f831dd04a3a370b0d29100fce14b80f",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:28:29Z",
+      "type": "grade-attested"
+    },
+    {
+      "data": {
+        "head": "0c7ba05140cf53ca090205ad19402cb274e78b69bdcb1b8c02f4e1330dc30dba",
+        "note": "",
+        "reference": "0xEXAMPLE",
+        "through_seq": 17,
+        "where": "eip155:11155111 (test)"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "97725b464a3884647131f38f02d72a51572d3e537e46be0556e60affe413d0bf",
+      "prev": "0c7ba05140cf53ca090205ad19402cb274e78b69bdcb1b8c02f4e1330dc30dba",
+      "seq": 18,
+      "sig": "dd7bb875993ea8f3ec05d24cff926ee957cb95709918409ec1dc9bf3734c59f59355f1a330433df1bfd8a8aa4f0b0ec6a2d877bf2f2e9d051a7831e2b1ad8d02",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:28:30Z",
+      "type": "anchored"
+    },
+    {
+      "data": {
+        "grade": "P4",
+        "missing_for_next": [
+          "P4 cannot be granted by this tool: it needs trustees, a fund, independent verifiers"
+        ],
+        "valid_until": "2027-12-06T22:29:05Z"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "aa2120810a50fef326bf4f31a74441341ae8d353963dc982b0cccb8cc03021a4",
+      "prev": "97725b464a3884647131f38f02d72a51572d3e537e46be0556e60affe413d0bf",
+      "seq": 19,
+      "sig": "af6234530bb0dbe8f0d319196e82fa151f728b4db43ef863a84abb9a2008bcceccb70060f895fbc0e876dbd8416284f46fb49aae30fda58aecc064fc9c520c08",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:29:05Z",
+      "type": "grade-attested"
+    },
+    {
+      "data": {
+        "bytes": 1283800,
+        "changes": "# Changes in v001\n\nDemo: no change to the files. Tier 3, to exercise the approval rule.\n",
+        "files": 2,
+        "hash": "f8e76635f1fc9c9494c68114e623060d084120867c13f6c1158a19f51407664f",
+        "status": "awaiting approval",
+        "test": {
+          "blocked_requests": [],
+          "browser": "chromium 158.0.8127.88",
+          "inject": null,
+          "metrics": {
+            "frame-00040.png": {
+              "changed_fraction": 0.0,
+              "ssim": 1.0
+            },
+            "frame-00120.png": {
+              "changed_fraction": 0.0,
+              "ssim": 1.0
+            },
+            "frame-00240.png": {
+              "changed_fraction": 0.0,
+              "ssim": 1.0
+            }
+          },
+          "page_errors": [],
+          "result": "pass"
+        },
+        "tier": 3,
+        "version": "v001"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "c0e22a971ca56454b605bcf7bb75e4fdfa665c321f602a745cc1f819c24ce56e",
+      "prev": "aa2120810a50fef326bf4f31a74441341ae8d353963dc982b0cccb8cc03021a4",
+      "seq": 20,
+      "sig": "5054b87356c198fbb536272882b40da56a396eb89bc010bfa473648fc5c214d5dd4fe2f54e39a8f6cdb4c4d97dec1cd7c77f71d5e37b7144414c25c38444ec07",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:30:18Z",
+      "type": "version-proposed"
+    },
+    {
+      "data": {
+        "approved_by": "Custodian-agent",
+        "hash": "f8e76635f1fc9c9494c68114e623060d084120867c13f6c1158a19f51407664f",
+        "note": "",
+        "role": "trustee",
+        "version": "v001"
+      },
+      "genesis": "9283230a5cf62e15db79c648dc582709e21b962a10164b349205a6e8af81c62e",
+      "hash": "72956a7d81718e9f1fe9f07b925efc7df1c7154526e55d2dfd5333eb29e4bd67",
+      "prev": "c0e22a971ca56454b605bcf7bb75e4fdfa665c321f602a745cc1f819c24ce56e",
+      "seq": 21,
+      "sig": "586870835ecbef7a4d5aeea0bd4447419c83695e436cf76e57c447a5f8d06b0a03b45824f215d5fa6d18f9127d514d683fd5fa99f4e3b803fd646d2fa3471200",
+      "signer": {
+        "key": "ed25519:dfcd8a15d456ae25c192cbe172862c113d294f5b25c54004bf61f82ccebd4d83",
+        "name": "Custodian-agent"
+      },
+      "tool": "conservator 0.3.0",
+      "ts": "2026-12-06T22:30:18Z",
+      "type": "version-approved"
+    }
+  ],
+  "head": "72956a7d81718e9f1fe9f07b925efc7df1c7154526e55d2dfd5333eb29e4bd67"
+}

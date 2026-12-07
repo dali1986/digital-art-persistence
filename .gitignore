@@ -1,0 +1,9 @@
+__pycache__/
+*.pyc
+node_modules/
+contracts/artifacts/
+contracts/cache/
+conservation-store/
+keys/
+*.key
+.DS_Store

@@ -1,0 +1,22 @@
+{
+  "ok": false,
+  "fails": [
+    "the anchored head is not in this record: it is an older copy or a different history"
+  ],
+  "rejected": [],
+  "warns": [
+    "token link is signed by the artist's record key only; no wallet signature ties it to the minter",
+    "no anchors: nothing outside the record fixes its history in time"
+  ],
+  "notes": [
+    "15 entries, 11 signed"
+  ],
+  "state": {
+    "grade": "none",
+    "current_version": "genesis",
+    "token": "eip155:1/erc721:0x000000000000000000000000000000000000dEaD/1",
+    "salvaged": false,
+    "dormant": false,
+    "days_since_heartbeat": 0
+  }
+}

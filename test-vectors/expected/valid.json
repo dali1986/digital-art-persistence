@@ -1,0 +1,21 @@
+{
+  "ok": true,
+  "fails": [],
+  "rejected": [],
+  "warns": [
+    "token link is signed by the artist's record key only; no wallet signature ties it to the minter"
+  ],
+  "notes": [
+    "18 entries, 14 signed",
+    "1 anchor(s) claimed; latest covers entries 1-17 at eip155:11155111 (test) (0xEXAMPLE). Check it at the source."
+  ],
+  "state": {
+    "grade": "P3",
+    "current_version": "genesis",
+    "token": "eip155:1/erc721:0x000000000000000000000000000000000000dEaD/1",
+    "salvaged": false,
+    "dormant": false,
+    "days_since_heartbeat": 0,
+    "grade_valid_until": "2027-12-06T22:28:29Z"
+  }
+}
