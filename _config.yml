@@ -1,0 +1,14 @@
+# Settings for the GitHub Pages site built from this repository.
+title: Digital Art Persistence
+description: "Draft 0.1: a framework, a signed record format and an optional token standard for keeping digital artworks alive."
+theme: jekyll-theme-primer
+
+# The document templates hold {{placeholders}} for the conservator tool, which the
+# site builder would otherwise blank out. Keep them, and other non-pages, off the site.
+exclude:
+  - conservator/templates
+  - conservator/ci
+  - contracts/package.json
+  - contracts/package-lock.json
+  - contracts/hardhat.config.js
+  - test-vectors/check.sh
